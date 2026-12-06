@@ -1,0 +1,31 @@
+query,expected_id,predicted_id,rank,latency_ms
+I build backend applications using Flask,1,1,1,0.6988000000092143
+I create interactive website interfaces with React,2,17,2,0.7126000000425847
+I develop predictive models and analyze statistics,3,16,2,0.7005999996181345
+I maintain and optimize relational databases,4,1,4,0.6315000000540749
+I protect computer systems from hackers,5,19,0,0.6737999997312727
+I develop applications for Android phones,6,6,1,0.6745000000591972
+I write software using algorithms and C++,7,7,1,0.6551000001309149
+I train artificial neural networks,8,8,1,0.6520000001728476
+I manage infrastructure on AWS and Azure,9,9,1,0.6637000001319393
+I design user friendly digital interfaces,10,10,1,0.6682000002911082
+I analyze spreadsheets and create business reports,11,20,0,0.653000000056636
+I automate software deployment pipelines,12,7,0,0.7633999998688523
+I organize teams and manage project deadlines,13,13,1,0.7445000001098379
+I configure routers and network connections,14,14,1,0.6890999998176994
+I create video games using Unity,15,15,1,0.6640000001425506
+I work with language models and text processing,16,16,1,0.6503999998130894
+I build websites using PHP and MySQL,17,17,1,0.654599999961647
+I find software bugs and automate testing,18,18,1,0.6417999998120649
+I help users solve computer problems,19,19,1,0.6426999998438987
+I collect business requirements from stakeholders,20,20,1,0.6435000000237778
+I develop server side web services,1,17,4,0.6315999999060296
+I make websites visually interactive,2,1,2,0.5701000000044587
+I discover patterns in large datasets,3,16,3,0.6368999997903302
+I manage structured information storage,4,1,4,0.5695999998351908
+I investigate digital threats and attacks,5,1,5,0.5831000003126974
+I create smartphone applications,6,1,0,0.5811000000903732
+I develop intelligent systems using deep learning,8,8,1,0.6336000001283537
+I turn raw business information into useful reports,11,20,0,0.6475000000136788
+I improve software reliability through testing,18,18,1,0.6502000001091801
+I assist customers with technical difficulties,19,19,1,0.6375000002663
